@@ -7,6 +7,12 @@ class Library
     public List<Person> Users { get; set; }
     public List<Book> Books { get; set; }
 
+    public Library(string name, string id)
+    {
+        Name = name;
+        Id = id;
+    }
+
     public List<Book> GetAllBooks()
     {
         return Books;
